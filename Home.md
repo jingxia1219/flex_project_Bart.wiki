@@ -43,5 +43,5 @@ Over the weekend, out team spent most of the time learning the new technologies 
             * Descriptions for each public attraction 
             * A photo for each Bart stop
  
-
+![Wireframe](https://s15.postimg.cc/d10ve3x8r/Flex_Project_Wireframe.png)
 
